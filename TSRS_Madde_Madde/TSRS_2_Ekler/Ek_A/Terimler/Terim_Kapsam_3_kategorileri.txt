@@ -1,0 +1,19 @@
+TERİM: Kapsam 3 kategorileri
+
+TANIM:
+Kapsam 3 sera gazı emisyonları, Sera Gazı Protokolü Kurumsal Değer Zinciri (Kapsam 3) Muhasebe ve Raporlama Standardında (2011) açıklandığı üzere aşağıdaki 15 kategoriye ayrılmıştır:
+(1) Satın alınan mal ve hizmetler,
+(2) Sermaye malları,
+(3) Kapsam 1 emisyonlarına veya Kapsam 2 emisyonlarına dâhil olmayan yakıt ve enerjiyle ilgili faaliyetler,
+(4) Yukarı yönlü ulaşım ve dağıtım,
+(5) Operasyonlarda üretilen atıklar,
+(6) İş seyahatleri,
+(7) Çalışanların işe gidiş gelişleri,
+(8) Yukarı yönlü kiralanan varlıklar,
+(9) Aşağı yönlü ulaşım ve dağıtım,
+(10) Satılan ürünlerin işlenmesi,
+(11) Satılan ürünlerin kullanımı,
+(12) Satılan ürünlerden kullanım ömrü dolanlara uygulanacak işlem,
+(13) Aşağı yönlü kiralanan varlıklar,
+(14) Bayilikler ve
+(15) Yatırımlar.

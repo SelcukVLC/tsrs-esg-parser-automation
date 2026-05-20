@@ -1,0 +1,26 @@
+# Block all Excel sheets (curational output)
+*.xlsx
+*.xls
+*.csv
+
+# Block all PowerPoint decks (curational output)
+*.pptx
+*.ppt
+
+# Block all images and media assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+TSRS_Ek_Goruntuleri/
+örnek ekran görüntüleri/
+slide_preview_p*.png
+
+# Block temporary and OS files
+.DS_Store
+__pycache__/
+*.pkl
+*.pyc
+*.pyo
+.idea/
+.vscode/

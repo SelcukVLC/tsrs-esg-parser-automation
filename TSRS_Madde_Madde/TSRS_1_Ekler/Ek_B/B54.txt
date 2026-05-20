@@ -1,0 +1,6 @@
+B54 Bazı durumlarda, raporlama dönemiyle karşılaştırılabilirliği sağlamak için karşılaştırmalı bir tutarı revize 
+etmek mümkün olmayabilir. Örneğin, önceki dönemdeki veriler, yeni bir metrik tanımının geriye dönük 
+olarak uygulanmasına izin verecek şekilde toplanmamış olabilir ve verilerin yeniden oluşturulması mümkün 
+olmayabilir. Önceki dönem için karşılaştırmalı bir tutarı revize etmenin mümkün olmaması durumunda , 
+işletme bu durumu açıklar. 
+Hatalar 

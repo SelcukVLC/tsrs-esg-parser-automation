@@ -1,0 +1,6 @@
+80 77 nci paragrafta yer alan ve işletmenin sürdürülebilirlikle ilgili finansal açıklamalarında raporlanan tutarları 
+etkileyen belirsizliklere ilişkin bilgileri açıklama sına ilişki n zorunluluk getiren hüküm , işletmenin en zor, 
+öznel veya karmaşık muhakemeler de bulunmasını  gerektiren tahminlerle ilgilidir. Değişkenlerin ve 
+varsayımların sayısı arttıkça, söz konusu muhakemeler daha öznel ve karmaşık bir hâle gelmekte ve buna 
+bağlı ola rak sürdürülebilirlikle ilgili finansal açıklamalarda raporlanan tutarları etkileyen belirsizlik 
+artmaktadır. 

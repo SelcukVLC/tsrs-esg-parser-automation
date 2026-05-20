@@ -1,0 +1,4 @@
+TERİM: Sürdürülebilirlikle ilgili finansal açıklamalar
+
+TANIM:
+Raporlayan işletmenin kısa, orta veya uzun vadede nakit akışlarını, finansmana erişimini veya sermaye maliyetini etkilemesi makul ölçüde beklenebilecek sürdürülebilirlikle ilgili risklerine ve fırsatlarına ilişkin bilgi sağlayan, genel amaçlı finansal raporların belirli bir biçimidir ve işletmenin yönetişimi, stratejisi ve sürdürülebilirlikle ilgili söz konusu risk ve fırsatlarla ilgili risk yönetimi ve ilgili metrik ve hedeflerle ilgili bilgileri de içerir.

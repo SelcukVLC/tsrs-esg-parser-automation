@@ -1,0 +1,11 @@
+B40 Bağlantılı bilgi, bilginin ilgili olduğu unsurlar arasındaki bağlantıların anlaşılmasını sağlar. Örneğin: 
+(a) İşletmenin sürdürülebilirlikle ilgili belirli bir fırsatı kovalaması ve bunun işletmenin hasılatında bir 
+artışla sonuçlanması durumunda , bağlantılı bilgi, işletmenin stratejisi ile finansal performansı 
+arasındaki ilişkiyi gösterecektir, 
+(b) İşletmenin, maruz kaldığı sürdürülebilirlikle ilgili iki risk arasında bir ödünleşim belirlemesi ve 
+söz konusu ödünleşime ilişkin değerlendirmesine dayanarak adım atması durumunda, bağlantılı 
+bilgi, bu riskler ile işletmenin stratejisi arasındaki ilişkiyi gösterecektir ve 
+(c) İşletmenin, sürdürülebilirlikle ilgili belirli bir hedefi taahhüt etmesi, ancak  bu taahhüdün,  
+mevzuattaki finansal tablolara alma kriterlerini henüz karşılamadığı için işletmenin finansal 
+durumunu veya finansal performansını henüz etkilememiş olması durumunda , bağlantılı bilgi bu 
+ilişkiyi gösterecektir. 

@@ -1,0 +1,3 @@
+D21 Doğrulanabilirlik, kullanıcılara bilgilerin tam, tarafsız ve doğru olduğuna dair güven vermeye yardımcı olur. 
+Bilginin kendisini veya bilgiyi elde etmek için kullanılan girdileri teyit etmek mümkünse, bilgi 
+doğrulanabilirdir. Doğrulanabilir bilgi, asli kullanıcılar için doğrulanamayan bilgiden daha faydalıdır. 

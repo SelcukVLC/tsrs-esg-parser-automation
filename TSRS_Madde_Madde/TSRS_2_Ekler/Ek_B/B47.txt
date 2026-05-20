@@ -1,0 +1,3 @@
+B47 İşletme Kapsam 3 sera gazı emisyonlarını ölçerken, birincil verilerin işletmenin değer zinciri faaliyetini ve 
+sera gazı emisyonlarını yansıtma olasılığı , ikincil verilerin yansıtma olasılığına göre daha yüksektir. Bu 
+nedenle, işletme -diğer her şey eşit olmak kaydıyla- birincil verilerin kullanımını önceliklendirir. 

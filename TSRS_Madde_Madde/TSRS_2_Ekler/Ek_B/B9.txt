@@ -1,0 +1,3 @@
+B9 Makul ve desteklenebilir bilgiler ; geçmiş olaylar a, mevcut koşullar a ve gelecekteki koşullar a ilişkin 
+tahminlerle ilgili bilgiler içerir. Ayrıca nicel veya nitel bilgiler ile dış kaynaktan elde edilen veya hâlihazırda 
+sahip olunan ya da işletme içinde geliştirilen bilgileri de içerir.  

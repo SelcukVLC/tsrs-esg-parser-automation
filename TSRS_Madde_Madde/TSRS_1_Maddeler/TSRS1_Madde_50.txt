@@ -1,0 +1,11 @@
+50 Bir metriğin işletme tarafından geliştirilmiş olması durumunda, işletme aşağıdakilere ilişkin bilgileri açıklar: 
+(a) Metriğin TSRS’ler dışındaki bir kaynaktan alınan bir metrikten uyarlanarak türetilip türetilmediği 
+ve eğer öyleyse, hangi kaynaktan alındığı ve işletme tarafından açıklanan metriğin söz konusu 
+kaynakta belirtilen metrikten ne şekilde farklılaştığı da  dâhil olmak üzere , metriğin nasıl 
+tanımlandığı, 
+(b) Metriğin mutlak bir ölçü mü, başka bir metrikle bağlantılı olarak ifade edilen bir ölçü mü yoksa 
+nitel bir ölçü mü olduğu (kırmızı, sarı, yeşil -veya KSY- tarzında olması durumu gibi), 
+(c) Metriğin üçüncü bir tarafça doğrulanıp doğrulanmadığı ve eğer öyleyse, hangi tarafın doğrulamayı 
+yaptığı ve  
+(d) Kullanılan yöntemin kısıtları ve yapılan önemli varsayımlar dâhil, metriği hesaplamak için 
+kullanılan yöntem ve hesaplama girdileri. 

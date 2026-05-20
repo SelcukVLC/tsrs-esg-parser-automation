@@ -1,0 +1,5 @@
+B38 Bir işletmenin Kapsam 3 sera gazı emisyonlarının ölçümü, yalnızca doğrudan ölçümü kapsamaktan ziyade 
+muhtemelen tahmin kullanımını da içerecektir. İşletme, Kapsam 3 sera gazı emisyonlarını ölçerken, bu 
+ölçümün gerçeğe uygun bir şekilde sunulm asını sağlayan bir ölçüm yaklaşım ını, girdileri ve varsayımları 
+kullanır. B40-B54 paragraflarında açıklanan ölçüm çerçevesi, bir işletmenin Kapsam 3 sera gazı 
+emisyonlarına ilişkin açıklamalarını hazırlarken kullanması için rehberlik sağlar. 

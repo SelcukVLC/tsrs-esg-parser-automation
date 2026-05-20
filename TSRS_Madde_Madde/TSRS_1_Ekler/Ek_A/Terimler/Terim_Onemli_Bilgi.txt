@@ -1,0 +1,4 @@
+TERİM: Önemli bilgi
+
+TANIM:
+Sürdürülebilirlikle ilgili finansal açıklamalar bağlamında bilgi; bilgilerin verilmemesinin, yanlış verilmesinin veya gizlenmesinin; genel amaçlı finansal raporların asli kullanıcılarının, finansal tablolar ile sürdürülebilirliğe ilişkin finansal açıklamaları içeren ve belirli bir raporlayan işletme hakkında bilgi sağlayan bu raporlara dayanarak verecekleri kararları etkilemesi makul ölçüde bekleniyorsa önemlidir.

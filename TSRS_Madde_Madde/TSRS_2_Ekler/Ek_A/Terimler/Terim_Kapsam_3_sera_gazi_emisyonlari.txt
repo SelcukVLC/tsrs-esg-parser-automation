@@ -1,0 +1,4 @@
+TERİM: Kapsam 3 sera gazı emisyonları
+
+TANIM:
+Hem yukarı hem de aşağı yönlü emisyonlar dâhil olmak üzere, işletmenin değer zincirinde ortaya çıkan dolaylı sera gazı emisyonlarıdır (Kapsam 2 sera gazı emisyonları dâhil değildir). Kapsam 3 sera gazı emisyonları, Sera Gazı Protokolü Kurumsal Değer Zinciri (Kapsam 3) Muhasebe ve Raporlama Standardındaki (2011) Kapsam 3 kategorilerini içerir.

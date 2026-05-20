@@ -1,0 +1,3 @@
+B51 İkincil verileri kullanması durumunda işletme, faaliyetin gerçekleştiği ülkeye dayanan veya bu ülkeyi temsil 
+eden faaliyet veya emisyon verilerin i önceliklendir ir. Örneğin işletme, kendi faaliyet gösterdiği veya  
+faaliyetin gerçekleştiği ülkeyle ilgili emisyon faktörlerini önceliklendirir. 

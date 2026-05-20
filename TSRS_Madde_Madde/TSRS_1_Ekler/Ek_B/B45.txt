@@ -1,0 +1,8 @@
+B45 Bir TSRS tarafından zorunlu tutulan bilgiler, işletme tarafından yayımlanan başka bir raporda da yer alabilir. 
+Örneğin, söz konusu bilgiler ilgili finansal tablolarda açıklanabilir. Önemli bilgiler, aşağıdaki koşulların 
+sağlanması şartıyla, çapraz referans verilmek suretiyle işletmenin sürdürülebilirlikle ilgili finansal 
+açıklamalarına dâhil edilebilir: 
+(a) Çapraz referans verilen bilgiler, sürdürülebilirlikle ilgili finansal açıklamalarla aynı şartlardadır ve 
+aynı tarihte mevcuttur ve 
+(b) Sürdürülebilirlikle ilgili tam bir finansal açıklama setinin anlaşılabilirliği, çapraz referans yoluyla 
+bilgi verilerek azaltılamaz. 

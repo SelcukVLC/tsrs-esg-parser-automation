@@ -1,0 +1,9 @@
+B42 B40 paragrafındaki özelliklere dayalı olarak - bir işletmenin ölçüm yaklaşımını, girdileri ve varsayımları 
+önceliklendirmesi ve işletmenin ilgili ödünleşimlere ilişkin değerlendirmeleri, yönetimin muhakemede 
+bulunmasını zorunlu kılar. Örneğin, işletme; değer zinciri faaliyeti ile bu faaliyetin neden olduğu sera gazı 
+emisyonlarının ortaya çıktığı ülkeyi ve bunlar için kullanılan teknolojiyi daha iyi yansıtan veriler ile güncel 
+veriler arasındaki ödünleşimleri dikkate alma  ihtiyacı duyabilir . Daha güncel veriler, değer zincirinde 
+kullanılan teknoloji ve söz konusu faaliyetin yeri dâhil olmak üzere, belirli bir faaliyet hakkında daha az detay 
+verebilir. Öte yandan, seyrek olarak yayımlanan daha eski verilerin, belirli bir faaliyeti ve bu faaliyetin neden 
+olduğu sera gazı emisyonlarını daha iyi yansıttığı değerlendirilebilir.  
+Doğrudan ölçüme dayalı veriler 

@@ -1,0 +1,6 @@
+TERİM: Değer zinciri
+
+TANIM:
+Raporlayan işletmenin iş modeliyle ilişkili tüm etkileşimler, kaynaklar ve ilişkiler ile işletmenin içerisinde faaliyet gösterdiği dış çevredir.
+
+Değer zinciri; işletmenin -tasarım aşamasından teslimata, tüketime ve kullanım ömrünün sonuna kadar- ürün veya hizmetlerini oluşturmak için kullandığı ve bağımlı olduğu etkileşimleri, kaynakları ve ilişkileri kapsar. Değer zinciri; işletme faaliyetlerindeki (örneğin; işletmenin malzeme ve hizmet tedariki, pazarlama ve ürün ve hizmet satışı ve teslimatı gibi dağıtım kanallarında yer alan insan kaynakları ve finansman) ve işletmenin içerisinde faaliyet gösterdiği coğrafi, jeopolitik ve düzenleyici çevrelerdeki etkileşimleri, kaynakları ve ilişkileri de içerir.

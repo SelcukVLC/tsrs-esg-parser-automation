@@ -1,0 +1,4 @@
+TERİM: Finanse edilen emisyonlar
+
+TANIM:
+İşletmenin yatırım yaptığı veya borç verdiği bir kuruluşun ya da tarafın brüt sera gazı emisyonlarının, işletme tarafından yapılan yatırım veya verilen borç ile ilişkilendirilen kısmıdır. Bu emisyonlar, Sera Gazı Protokolü Kurumsal Değer Zinciri (Kapsam 3) Muhasebe ve Raporlama Standardında (2011) tanımlanan Kapsam 3 Kategori 15'in (yatırımlar) bir parçasıdır.

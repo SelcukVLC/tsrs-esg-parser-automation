@@ -1,0 +1,6 @@
+B51 B50 paragrafında yer alan  hükmü uygularken işletme, aşağıdaki durumlarda, revize edilmiş karşılaştırmalı 
+tutarı açıklama ihtiyacı duymaz: 
+(a) Bunu yapmak mümkün değildir (Bkz. B54 paragrafı). 
+(b) Metrik ileriye yönelik tir. İleriye yönelik metrikler, gelecekteki muhtemel işlem, olay ve diğer 
+koşullarla ilgi lidir. İleriye yönelik bir metrik için karşılaştırmalı bir tutarı revize etmek , geriye 
+dönük bilgi kullanımını gerektirmiyorsa, işletmenin bunu yapmasına izin verilir. 

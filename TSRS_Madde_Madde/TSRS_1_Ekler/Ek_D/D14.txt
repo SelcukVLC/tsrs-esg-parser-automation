@@ -1,0 +1,4 @@
+D14 Tarafsızlık, ihtiyatlı davranışla desteklenir. İhtiyatlılık, belirsizlik koşullarında muhakemede bulunurken 
+temkinli davranmak tır. İhtiyatlı davranmak, fırsatların olduğundan yüksek gösterilmemesi ve risklerin 
+olduğundan düşük gösterilmemesi anlamına gelir. Aynı şekilde, ihtiyatlı davranmak fırsatların olduğundan 
+düşük, risklerin olduğundan yüksek gösterilmesine izin vermez. 

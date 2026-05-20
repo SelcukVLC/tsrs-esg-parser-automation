@@ -1,0 +1,4 @@
+TERİM: Senaryo analizi
+
+TANIM:
+Gelecekteki olayların olası sonuçlarının belirsizlik koşullarında belirlenmesi ve değerlendirilmesi sürecidir.

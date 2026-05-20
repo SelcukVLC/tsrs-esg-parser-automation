@@ -1,0 +1,4 @@
+D22 Doğrulanabilirlik, bilgili ve çeşitli bağımsız gözlemcilerin belirli bir açıklamanın gerçeğe uygun sunulduğu 
+hususunda, tam bir anlaşmaya varmasalar da  görüş birliğine varabilmeleri anlamına gelir. Nicel bilginin 
+doğrulanabilir olması için tek bir nokta tahmini olması gerekmez. Bir dizi olası tutarlar ve ilgili olasılıklar da 
+doğrulanabilir niteliktedir. 

@@ -1,0 +1,9 @@
+B42 Açıklamalar arasında bağlantı kurmak; gerekli açıklamaları ve çapraz referansları vermeyi ve tutarlı verileri, 
+varsayımları ve ölçü birimleri ni kullanmayı -bunlarla sınırlı olmamakla kaydıyla - içerir. Bağlantılı bilgi 
+sağlarken, işletme; 
+(a) Açıklamalar arasındaki bağlantıları açık ve öz bir şekilde açıklar, 
+(b) TSRS’lerin, ortak bilgi unsurlarının açıklanmasını gerektirmesi durumunda, gereksiz tekrarlardan 
+kaçınır ve 
+(c) İşletmenin sürdürülebilirlikle ilgili finansal açıklamalarının hazırlanmasında kullanılan veri ve 
+varsayımlar ile ilgili finansal tabloların hazırlanmasında kullanılan veri ve varsayımlar arasındaki 
+önemli farklılıklar hakkında bilgi verir. 

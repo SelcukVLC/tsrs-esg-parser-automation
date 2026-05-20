@@ -1,0 +1,4 @@
+TERİM: Kapsam 1 sera gazı emisyonları
+
+TANIM:
+Bir işletmenin sahip olduğu veya kontrol ettiği kaynaklardan ortaya çıkan doğrudan sera gazı emisyonlarıdır.

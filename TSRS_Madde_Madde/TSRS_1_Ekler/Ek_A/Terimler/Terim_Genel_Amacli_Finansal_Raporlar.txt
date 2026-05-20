@@ -1,0 +1,9 @@
+TERİM: Genel amaçlı finansal raporlar
+
+TANIM:
+Raporlayan işletme hakkında, o işletmeye kaynak sağlamaya ilişkin kararlar verirken asli kullanıcılar için faydalı olacak finansal bilgileri sağlayan raporlardır. Bu kararlar, aşağıdakilere ilişkin kararları içerir:
+(a) Özkaynak araçlarının ve borçlanma araçlarının satın alınması, satılması veya elde tutulması,
+(b) Kredi ve diğer borçlanma araçlarının alınması ya da satılması veya
+(c) İşletme yönetiminin işletmenin ekonomik kaynaklarını kullanmasını etkileyen, yönetimin faaliyetlerini oylama ya da başka bir şekilde etkileme gibi hakların kullanılması.
+
+Genel amaçlı finansal raporlama, -bunlarla sınırlı olmamak üzere- işletmenin genel amaçlı finansal tablolarını ve sürdürülebilirlikle ilgili finansal açıklamalarını içerir.

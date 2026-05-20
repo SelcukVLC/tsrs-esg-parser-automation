@@ -1,0 +1,11 @@
+B4 İşletme, şartlarını değerlendirirken ve iklimle ilgili senaryo analizi için kullanacağı yaklaşıma karar verirken, 
+iklimle ilgili risk ve fırsatlara maruz kalma durumunu değerlendirir. Bu değerlendirme, iklimle ilgili senaryo 
+analizinde belirli bir yaklaşımı kullanmanın potansiyel faydalarını anlamak açısından gerekli bağlamı sağlar. 
+Örneğin, iklimle ilgili riske maruz kalma derecesi yüksek olan bir işletme için , iklimle ilgili senaryo 
+analizinde daha nicel veya teknik olarak daha gelişmiş bir yaklaşımın kullanılması, işletme ve genel amaçlı 
+finansal raporların kullanıcıları açısından daha faydalıdır. İşletmenin iklimle ilgili az veya görece daha hafif 
+risk ve fırsatlara maruz kalması durumunda, genel amaçlı finansal raporların kullanıcılarının, iklimle ilgili 
+nicel veya teknik olarak gelişmiş senaryo analizlerinden yararlanma olasılığı daha düşük olacaktır. Bunun 
+anlamı -diğer her şey eşit olduğunda- işletme iklimle ilgili risk veya fırsatlara ne kadar fazla maruz kalırsa, 
+işletmenin iklimle ilgili senaryo analizinin teknik olarak daha gelişmiş bir formunun gerekli olduğuna karar 
+verme olasılığı o kadar yüksek olacaktır.  

@@ -1,0 +1,60 @@
+29 İşletme, sektörler-arası metrik kategorileriyle ilgili aşağıdaki bilgileri açıklar:  
+(a) Sera gazı emisyonları—işletme; 
+(i) Raporlama dönemi boyunca üretilen, metrik ton CO2 eşdeğeri olarak ifade edilen (Bkz. 
+B19-B22 paragrafları) ve aşağıdaki şekilde sınıflandırılan mutlak brüt sera gazı 
+emisyonlarını açıklar: 
+(1) Kapsam 1 sera gazı emisyonları, 
+(2) Kapsam 2 sera gazı emisyonları ve 
+(3) Kapsam 3 sera gazı emisyonları. 
+(ii) Yetkili bir makam veya işletmenin kote olduğu borsa, sera gazı emisyonlarının farklı bir 
+yöntem kullanılarak ölçülmesini zorunlu kılmadıkça,  Sera Gazı Protokolü: Kurumsal 
+Muhasebe ve Raporlama Standardına (2004) uygun olarak  ölçer (Bkz. B23-B25 
+paragrafları), 
+(iii) Aşağıdakiler de dâhil, sera gazı emisyonlarını ölçmek için kullandığı yaklaşımı açıklar 
+(Bkz. B26-B29 paragrafları):  
+(1) Sera gazı emisyonlarını ölçmek için kullandığı ölçüm yaklaşım ı, girdiler ve 
+varsayımlar, 
+(2) Sera gazı emisyonlarını ölçmek için kullandığı ölçüm yaklaşımını, girdileri ve 
+varsayımları seçme nedeni ve 
+(3) Raporlama döneminde; ölçüm yaklaşımında, girdilerde ve varsayımlarda 
+yaptığı değişiklikler ile bu değişikliklerin nedenleri, 
+(iv) 29(a)(i)(1)-(2) paragrafı uyarınca açıklanan Kapsam 1 v e Kapsam 2 sera gazı 
+emisyonları için; emisyonları aşağıdakiler arasında ayrıştırır:  
+(1) Konsolide edilen grup (örneğin, TFRS’leri uygulayan bir işletme için bu grup, 
+ana şirket ve onun konsolide edilen bağlı ortaklıklarından oluşur) ve 
+(2) 29(a)(iv)(1) paragrafının dışında bırakılan diğer yatırım yapılanlar (örneğin; 
+TFRS’leri uygulayan bir işletme için bu yatırımlar; iştirakleri, iş ortaklıklarını 
+ve konsolide edilmeyen bağlı ortaklıkları içerir). 
+(v) 29(a)(i)(2) paragrafı uyarınca açıklanan Kapsam 2 sera gazı emisyonları için; lokasyona-
+dayalı Kapsam 2 sera gazı emisyonlarını açıklar ve kullanıcıların işletmenin Kapsam 2 
+sera gazı emisyonlarını anlamalarını sağlamak için gerekli olan sözleşme ye dayalı  
+araçlar hakkında bilgi sağlar (Bkz. B30-B31 paragrafları) ve 
+(vi) 29(a)(i)(3) paragrafı uyarınca ve B32 -B57 paragraflarına atıfta bulunularak açıklanan 
+Kapsam 3 sera gazı emisyonları için aşağıdakileri açıklar: 
+(1) Sera Gazı Protokolü Kurumsal Değer Zinciri (Kapsam 3) Muhasebe ve 
+Raporlama Standardında (2011) tanımlanan Kapsam 3 kategorilerine uygun 
+olarak, işletmenin Kapsam 3 sera gazı emisyon ölçümüne dâhil edilen 
+kategoriler ve 
+(2)  İşletme faaliyetlerinin varlık yönetimi, ticari bankacılık veya sigortacılık 
+faaliyetlerini içermesi durumunda,  işletmenin Kategori 15 sera gazı 
+emisyonları veya yatırımlarıyla ilişkili olanlar ( finanse edilen emisyonlar ) 
+hakkında ilave bilgiler (Bkz. B58-B63 paragrafları), 
+(b) İklimle ilgili geçiş riskleri —iklimle ilgili geçiş risklerine karşı kırılgan varlıkların veya işletme 
+faaliyetlerinin miktarı ve yüzdesi, 
+(c) İklimle ilgili fiziksel riskler—iklimle ilgili fiziksel risklere karşı kırılgan varlıkların veya işletme 
+faaliyetlerinin miktarı ve yüzdesi, 
+(d) İklimle ilgili fırsatlar— iklimle ilgili fırsatlarla uyumlu  hâle getirilmiş varlıkların veya işletme 
+faaliyetlerinin miktarı ve yüzdesi, 
+(e) Sermaye dağıtımı—iklimle ilgili risk ve fırsatlara yönelik dağıtılan sermaye harcaması, finansman 
+veya yatırım miktarı, 
+(f) İç karbon fiyatları—işletme aşağıdakileri açıklar: 
+(i) İşletmenin karar verme sürecinde bir karbon fiyatı uygulayıp uygulamadığına ve ne 
+şekilde uyguladığına dair bir açıklama (örneği n; yatırım kararları, transfer 
+fiyatlandırması ve senaryo analizi) ve 
+(ii) İşletmenin, sera gazı emisyonlarının maliyetlerini değerlemek için kullandığı her bir 
+metrik ton sera gazı emisyonunun fiyatı, 
+(g) Ücretlendirme— işletme aşağıdakileri açıklar: 
+(i) İklimle ilgili hususların yönetici ücretlerine dâhil edilip edilmediğine ve nasıl dâhil 
+edildiğine dair bir açıklama (ayrıca bkz. 6(a)(v) paragrafı), 
+(ii) İklimle ilgili hususlarla bağlantılı olarak cari dönemde finansal tablolara alınan üst düzey 
+yönetici ücretlerinin yüzdesi. 

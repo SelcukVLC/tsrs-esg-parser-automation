@@ -1,0 +1,4 @@
+D27 Bir açıklamanın sahip olabileceği en açık biçim, bilginin niteliğine bağlıdır ve açıklayıcı sözel metne ilave 
+olarak tablolar, grafikler veya diyagramlar içerebilir. Grafikler veya diyagramların kullanılması durumunda, 
+önemli detayların gizlenmesini önlemek amacıyla ilave metin veya tabloların kullanılmasına ihtiyaç 
+duyulabilir. 

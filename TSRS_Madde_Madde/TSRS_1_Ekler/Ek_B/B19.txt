@@ -1,0 +1,2 @@
+B19 Önemlilikle ilgili muhakemeler işletmeye özgüdür. Dolayısıyla, bu Standart, önemlilik için herhangi bir eşik 
+değer belirlemez veya belirli bir durumda neyin önemli olduğunu önceden tayin etmez. 

@@ -1,0 +1,6 @@
+B68 Sera gazı emisyon hedefinin bulunması durumunda, işletme, hedefin brüt sera gazı emisyon hedefi mi yoksa 
+net sera gazı  emisyon hedefi mi olduğunu belirtmekle yükümlüdür. Brüt sera gazı emisyon hedefleri, 
+işletmenin değer zinciri içinde planlanan sera gazı emisyonlarındaki toplam değişiklikleri yansıtır. Net sera 
+gazı emisyonu hedefleri, işletmenin hedeflenen brüt sera gaz ı emisyonlarından , planlanan herhangi bir 
+denkleştirme çabası (örneğin; işletmenin sera gazı emisyonlarını den kleştirmek üzere planlanan  karbon 
+kredisi kullanımı) çıkarılarak elde edilir. 

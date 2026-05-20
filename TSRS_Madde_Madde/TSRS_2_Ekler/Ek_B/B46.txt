@@ -1,0 +1,3 @@
+B46 İşletmenin Kapsam 3 sera gazı emisyonlarının ölçümü ; doğrudan işletmenin değer zincirindeki belirli 
+faaliyetlerden elde edilen verilere (birincil veriler), doğrudan işletmenin değer zincirindeki faaliyetlerden elde 
+edilmeyen verilere (ikincil veriler) veya bunların bir kombinasyonuna dayanacaktır.  

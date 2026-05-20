@@ -1,0 +1,4 @@
+TERİM: Dolaylı sera gazı emisyonları
+
+TANIM:
+İşletme faaliyetlerinin bir sonucu olan, ancak başka bir işletmenin sahip olduğu veya kontrol ettiği kaynaklarda meydana gelen emisyonlardır.

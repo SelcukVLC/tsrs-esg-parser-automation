@@ -1,0 +1,6 @@
+TERİM: Kapsam 2 sera gazı emisyonları
+
+TANIM:
+İşletme tarafından tüketilen satın alınmış veya edinilmiş elektriğin, buharın, ısıtmanın veya soğutmanın üretiminden kaynaklanan dolaylı sera gazı emisyonlarıdır.
+
+Satın alınmış ve edinilmiş elektrik; işletme tarafından satın alınarak veya başka bir yöntemle işletme sınırlarına kadar getirilen elektriktir. Kapsam 2 sera gazı emisyonları, fiziki olarak, elektriğin üretildiği tesiste ortaya çıkmaktadır.

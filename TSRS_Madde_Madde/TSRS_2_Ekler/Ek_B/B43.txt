@@ -1,0 +1,2 @@
+B43 Kapsam 3 sera gazı emisyonlarını n miktarını belirlemek  için iki yöntem kullanılır: doğrudan ölçüm ve 
+tahmin. Diğer her şey eşit olmak kaydıyla, işletme bu iki yöntem arasından doğrudan ölçümü önceliklendirir. 

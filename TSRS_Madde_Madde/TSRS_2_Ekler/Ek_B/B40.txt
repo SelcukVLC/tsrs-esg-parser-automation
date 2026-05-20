@@ -1,0 +1,8 @@
+B40 Bir işletmenin Kapsam 3 sera gazı emisyonlarının ölçümü, çeşitli girdilere dayanır. Bu Standart, işletmenin 
+Kapsam 3 sera gazı emisyonlarını ölçmek için kullanması gereken girdileri belirtmez, ancak işletmenin , 
+aşağıdaki belirleyici özellikleri kullanarak girdi leri ve varsayımlar ı önceliklendirmesini  zorunlu kılar  
+(aşağıdakiler, özellikli bir sıralamaya göre listelenmemiştir): 
+(a) Doğrudan ölçüme dayalı veriler (B43-B45 paragrafları), 
+(b) İşletmenin değer zincirindeki belirli faaliyetlerden elde edilen veriler (B46-B49 paragrafları), 
+(c) Değer zinciri faaliyetinin ve bu faaliyetin neden olduğu sera gazı emisyonlarının ortaya çıktığı 
+ülkeyi ve bunlar için kullanılan teknolojiyi gerçeğe uygun bir şekilde sunan güncel veriler (B50-

@@ -1,0 +1,2 @@
+D29 Açıklamalar, yalnızca önemli bilgileri içeriyorsa özdür. Dâhil edilen önemli olmayan bir bilgi, önemli 
+bilgilerin gizlenmesini önleyecek şekilde sunulur. 

@@ -1,0 +1,6 @@
+B52 İkincil verileri kullanması durumunda işletme, raporlama dönemi boyunca işletmenin değer zinciri faaliyetini 
+temsil eden v e güncel olan faaliyet veya emisyon verilerin i önceliklendirir. Bazı ülkelerde -ve bazı 
+teknolojiler için- ikincil veriler yıllık olarak toplanır ve bu nedenle, verilerin işletmenin mevcut uygulamasını 
+temsil e diyor olması  muhtemeldir. Ancak, bazı ikincil veri kaynakları, işletmenin kendi raporlama 
+döneminden farklı bir raporlama döneminde toplanan bilgilere dayanır. 
+Doğrulanmış veriler 

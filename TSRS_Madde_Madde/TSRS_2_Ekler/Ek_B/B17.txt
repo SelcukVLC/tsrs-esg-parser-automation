@@ -1,0 +1,9 @@
+B17 İşletme, iklimle ilgili senaryo analizi için daha basit bir  yaklaşımın işletmenin içinde bulunduğu şartlara 
+uygun olması durumunda, nitelik sel senaryo anlatımları gibi , bu tür bir  yaklaşım kullanabilir. Örneğin, 
+işletmenin hâlihazırda iklimle ilgili nicel senaryo analizini yürütecek beceri, yetenek veya kaynakları nın 
+bulunmadığı ancak iklimle ilgili riske maruz kalma derecesinin yüksek olduğu bir durumda, işletme 
+başlangıçta iklimle ilgili senaryo analizi için daha basit bir yaklaşım kullanabilir ancak yeteneklerini tecrübe 
+yoluyla geliştirecek ve böylece zaman içerisinde iklimle ilgili senaryo analizi  için daha gelişmiş nicel bir 
+yaklaşım uygulayacaktır. İklimle ilgili risk ve fırsatlara maruz kalma derecesi yüksek olan ve gerekli beceri, 
+yetenek veya kaynaklara erişimi olan bir işletmenin, iklimle ilgili senaryo anali zine yönelik daha gelişmiş 
+nicel bir yaklaşım uygulaması zorunludur. 

@@ -1,0 +1,3 @@
+Ek C 
+Rehberlik kaynakları 
+Bu ek, TSRS 1’in ayrılmaz bir parçasıdır ve Standardın diğer bölümleriyle aynı bağlayıcılığa sahiptir.  

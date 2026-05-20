@@ -1,0 +1,6 @@
+79 Sürdürülebilirlikle ilgili finansal açıklamalard a raporlanan tutarlar doğrudan ölçüleme yip yalnızca tahmin 
+edilebildiğinde, ölçüm belirsizliği ortaya çıkar. Bazı durumlarda, bir tahmin, belirsiz çıktıları olan gelecekteki 
+muhtemel olaylara ilişkin v arsayımları içerir. Makul tahminlerin kullanılması ; sürdürülebilirlikle ilgili 
+finansal açıklamaların hazırlanmasında ana unsurlardan biridir ve tahminlerin doğru bir şekilde tanımlanması 
+ve açıklanması durumunda , söz konusu bilgilerin faydalı olma niteliğini zayıflatmaz . Yüksek düzeyde bir 
+ölçüm belirsizliği bile, böyle bir tahminin faydalı bilgi sağlamasını engellemez. 

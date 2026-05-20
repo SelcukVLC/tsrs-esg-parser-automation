@@ -1,0 +1,4 @@
+TERİM: Açıklama konusu
+
+TANIM:
+Bir TSRS'de veya bir SASB Standardında düzenlendiği şekliyle; belirli sektörde yer alan işletmeler tarafından yürütülen faaliyetlere dayanan, sürdürülebilirlikle ilgili belirli bir risk veya fırsattır.

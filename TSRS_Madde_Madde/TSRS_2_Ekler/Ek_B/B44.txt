@@ -1,0 +1,3 @@
+B44 “Doğrudan ölçüm”, sera gazı emisyonlarının doğrudan izlenmesini ifade eder ve teoride en doğru kanıtı 
+sağlar. Bununla birlikte, Kapsam 3 sera gazı emisyonlarının doğrudan ölçülmesiyle ilgili zorluklar nedeniyle, 
+Kapsam 3 sera gazı emisyon verilerinin tahmin de içermesi beklenir. 

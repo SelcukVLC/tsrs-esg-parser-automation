@@ -1,0 +1,2 @@
+49 TSRS’ler dışındaki bir kaynaktan alınan bir metriği açıklaması durumunda işletme, kaynağı ve alınan metriği 
+belirler. 

@@ -1,0 +1,7 @@
+B11 İşletme, iklimle ilgili senaryo analizinde kullanılacak girdileri seçerken, -senaryolar, değişkenler ve diğer 
+girdiler dâhil- aşırı maliyet veya çabaya kat lanmaksızın raporlama tarihinde elde edilebilen tüm makul ve 
+desteklenebilir bilgileri dikkate al ır. Senaryo analizinde kullanılan girdiler, nicel veya nitel bilgiler ile dış 
+kaynaktan elde edilen veya hâlihazırda sahip olunan ya da işletme içinde geliştir ilen bilgileri içerebilir. 
+Örneğin, gelecekteki trendleri ve makul sonuçlara giden çeşitli yolları tanımlayan -yetkili kaynaklardan 
+alınan- iklimle ilgili kamuya açık senaryoların, işletme için aşırı maliyet veya çabaya katlanmaksızın 
+ulaşılabilir olduğu değerlendirilir. 

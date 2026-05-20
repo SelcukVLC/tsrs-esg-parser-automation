@@ -1,0 +1,9 @@
+B14 İşletmenin dirençliliğine ilişkin değerlendirme; yalnızca iklimle ilgili senaryo analizine yönelik münferit 
+girdiler tarafından değil, aynı zamanda analizi yürütmek için bu girdileri bir araya getirirken  işletmenin 
+geliştirdiği bilgilerden de etkil enecektir. İşletme, aşırı maliyet veya çabaya katlanma ksızın raporlama 
+tarihinde elde edilebilen tüm makul ve desteklenebilir bilgileri dikkate almasını sağlayacak analitik seçimleri 
+(örneğin, nitel analizin mi yoksa nicel modellemenin mi kullanılacağını) önceliklendirir. Örneğin, işletmenin 
+-aşırı maliyet ve çabaya katlanmaksızın- belirli bir sonuçla ilişkili (örneğin, 1,5 santigrat derece sonucu) çoklu 
+karbon fiyatlandırma politikalarını  birleştirebilmesi durumunda , bu analizin işletmenin dirençlilik 
+değerlendirmesini güçlendirmesi muhtemeldir ( bu tür bir yaklaşımın işletmenin maruz kaldığı riskle 
+uygunluğunun kabul edildiği varsayılmıştır).  

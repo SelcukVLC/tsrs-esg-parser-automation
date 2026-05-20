@@ -1,0 +1,9 @@
+B23 Olası sonuçları değerlendirirken işletme, geçerli tüm durum ve şartları dikkate alır. Olayın meydana gelme 
+olasılığı yüksek ve potansiyel etkileri önemliyse, gelecekteki muhtemel olayla ilgili bir bilginin önemli olarak 
+değerlendirilmesi daha olasıdır. Bununla birlikte, işletme, düşük olasılıklı ve yüksek etkili sonuçlara ilişkin 
+bir bilginin, tek başına veya diğer düşük olasılıklı ve yüksek etkili sonuçlara ilişkin bilgilerle birlikte önemli 
+olup olamayacağını da değerlendirir. Örneğin, işletme, tedarik zincirindeki aksamalar gibi her biri aynı türde 
+aksamalara neden olabilecek , sürdürülebilirlikle ilgili çeşitli risklere maruz kalabilir. Münferit risk 
+kaynağında aksama olması pek olası değilse, bu kaynağa ilişkin bilgiler önemli olmayabilir. Bununla birlikte, 
+-tüm kaynaklardaki tedarik zincirinde gerçekleşen aksama riski gibi - toplulaştırılmış riske ilişkin bilgiler  
+önemli olabilir. 

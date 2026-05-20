@@ -1,0 +1,6 @@
+15 İşletme, genel amaçlı finansal raporların kullanıcılarının aşağıdakileri anlamalarını sağlayan bilgileri açıklar: 
+(a) İlgili raporlama dönemi için; iklimle ilgili risk ve fırsatların işletmenin finansal durumu, finansal 
+performansı ve nakit akışları üzerindeki etkileri (mevcut finansal etkiler) ve  
+(b) İklimle ilgili risk ve fırsatların işletmenin finansal planlamasına ne şekilde dâhil edildiği de dikkate 
+alınmak suretiyle, iklimle ilgili risk ve fırsatların kısa, orta ve uzun vadede  işletmenin finansal 
+durumu, finansal performansı ve nakit akışları üzerindeki öngörülen etkileri (öngörülen etkiler). 

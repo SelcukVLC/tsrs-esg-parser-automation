@@ -1,0 +1,4 @@
+TERİM: Küresel ısınma potansiyeli
+
+TANIM:
+Belirli bir sera gazının bir biriminin, bir birim CO2 ile karşılaştırıldığında oluşturduğu ışınımsal zorlama etkisini (atmosfere zarar derecesini) tanımlayan bir faktördür.

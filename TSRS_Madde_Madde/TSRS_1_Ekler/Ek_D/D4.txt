@@ -1,0 +1,5 @@
+D4 İhtiyaca uygun sürdürülebilirlikle ilgili finansal bilgi, asli kullanıcılar tarafından verilen kararlarda fark 
+yaratma gücüne sahiptir. Bazı kullanıcıların bilgiden faydalanmayı tercih etmemesi veya bilgiyi diğer 
+kaynaklardan elde etmiş olması durumunda dahi bilgi, verilen kararda fark yaratma gücüne sahip olabilir. 
+Sürdürülebilirlikle ilgili finansal bilgi; tahmin değeri, doğrulama değeri veya  her ikisini birden taşıyorsa, 
+kullanıcılar tarafından verilen kararlarda fark yaratma gücüne sahiptir. 

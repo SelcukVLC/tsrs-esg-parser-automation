@@ -1,0 +1,9 @@
+B54 Doğrulanmış veriler, işletme içinden veya işletme dışından doğrulanmış verileri içerebilir . Doğrulama; 
+yerinde kontrol, hesaplamaların gözden geçirilmesi veya verilerin diğer kaynaklarla çapraz kontrolü dâhil 
+olmak üzere çeşitli şekillerde gerçekleştirilebilir. Bununla birlikte, bazı durumlarda işletme, Kapsam 3 sera 
+gazı emisyonlarını aşırı maliyet veya çabaya katlanmaksızın doğrulayamayabilir. Örneğin, veri hacmi  
+nedeniyle ya da verilerin, raporlayan işletmenin çok uzak bir seviyesinde yer alan  değer zincirindeki 
+işletmelerden -yani raporlayan işletmenin doğrudan etkileşimde bulunmadığı işletmelerden - elde edilmiş 
+olması nedeniyle, işletmenin doğrulanmış tam bir veri seti elde etmesi engellenebilir.  Bu tür durumlarda, 
+işletmenin doğrulanmamış verileri kullanması gerekebilir. 
+Kapsam 3 sera gazı emisyonlarına ilişkin girdilerin açıklanması 

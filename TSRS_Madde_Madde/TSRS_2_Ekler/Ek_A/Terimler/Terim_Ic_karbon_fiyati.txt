@@ -1,0 +1,6 @@
+TERİM: İç karbon fiyatı
+
+TANIM:
+İşletme tarafından; yatırım, üretim ve tüketim modellerindeki değişikliklerin doğuracağı finansal sonuçlar ile potansiyel teknolojik ilerlemenin ve gelecekteki emisyon azaltım maliyetlerinin doğuracağı finansal sonuçları değerlendirmek amacıyla kullanılan fiyattır. İç karbon fiyatları, işletmeler tarafından işle ilgili çok çeşitli uygulamalarda kullanılabilir. İşletmeler tarafından yaygın olarak kullanılan iki tür iç karbon fiyatı bulunmaktadır:
+(a) İşletmenin ücretlendirmediği; ancak risk etkileri, yeni yatırımlar, projelerin net bugünkü değeri ve çeşitli girişimlerin maliyet ve faydaları gibi hususlar üzerindeki ekonomik etkilerini veya ödünleşimleri anlamak için kullanılabilecek teorik bir maliyet veya itibari bir tutar olan gölge fiyattır ve
+(b) Karbon fiyatı olan bir iç vergi veya harçtır ve işletmenin sera gazı emisyonlarına dayalı olarak bir ticari faaliyetine, ürün hattına veya başka bir iş birimine yüklenir (iç vergi ve ücretler, şirket içi transfer fiyatlandırmasına benzemektedir).

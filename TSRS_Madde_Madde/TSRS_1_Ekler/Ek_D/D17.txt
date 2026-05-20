@@ -1,0 +1,10 @@
+D17 Genel amaçlı finansal raporların asli kullanıcıları tarafından verilen kararlar, bir yatırımı satmak veya elde 
+tutmak ya da bir raporlayan işletmeye veya diğerine yatırım yapmak gibi alternatifler arasında tercih 
+yapmalarını gerektirir. Karşılaştırılabilirlik, kullanıcıların unsurlar arasındaki benzerlikleri ve farklılıkları 
+belirleyebilmesini ve anlayabilmesini sağlayan bir özelliktir. Diğer niteliksel özelliklerden farklı olarak 
+karşılaştırılabilirlik, tek bir uns urla ilgili değildir. Karşılaştırma yapılabilmesi için en az iki unsur 
+gerekmektedir. Bilgi, aşağıdakilerle karşılaştırılabiliyorsa (yani karşılaştırılabilir özellikteyse), kullanıcılar 
+açısından daha faydalıdır: 
+(a) İşletme tarafından daha önceki dönemlerde sağlanan bilgiler ve 
+(b) Özellikle benzer faaliyetlerde bulunan veya aynı sektörde faaliyet gösteren, diğer işletmeler 
+tarafından sağlanan bilgiler. 

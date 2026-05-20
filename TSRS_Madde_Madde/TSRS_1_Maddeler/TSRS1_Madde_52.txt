@@ -1,0 +1,4 @@
+52 İşletmenin hedeflerini belirlemek ve bu hedeflere ulaşma konusundaki ilerlemeyi izlemek için kullanılan 
+metrikler dâhil olmak üzere , metriklerin tanımı ve hesaplanması ilerleyen zaman boyunca tutarlıdır. Bir 
+metriğin yeniden tanımlanması veya yerine başka bir metriğin kullanılması durumunda, işletme B52 
+paragrafını uygular. 

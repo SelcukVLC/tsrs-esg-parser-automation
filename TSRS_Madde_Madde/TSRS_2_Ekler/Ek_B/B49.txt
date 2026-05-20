@@ -1,0 +1,11 @@
+B49 Kapsam 3 sera gazı emisyonları için ikincil veriler, doğrudan işletmenin değer zincirindeki belirli 
+faaliyetlerden elde edilmeyen verilerdir. İkincil veriler genellikle üçüncü taraf veri sağlayıcıları tarafından 
+(örneğin, yayımlanmış veri tabanlarından, devlet istatistiklerinden, literatür çalışmalarından ve sektör 
+birliklerinden) sağlanır ve ortalama sektör verilerini içerir. İkincil veriler, faaliyet veya emisyon faktörlerini 
+yaklaşık olarak tahmin etmek için kullanılan verileri içerir. Buna ek olarak ikincil veriler, başka bir faaliyete 
+ilişkin sera gazı emisyonlarını tahmin etmek için kullanılan, belirli bir faaliyete ait birincil verileri ( temsili 
+veriler) içerir. Kapsam 3 sera gazı emisyonlarını ölçmek için ikincil verileri kullanması durumunda, işletme 
+bu verilerin işletmenin faaliyetlerini gerçeğe ne ölçüde uygun yansıttığını değerlendirir. 
+Değer zinciri faaliyeti ile bu faaliyetin neden olduğu sera gazı emisyonlarının ortaya 
+çıktığı ülkeyi ve bunlar için kullanılan teknolojiyi gerçeğe uygun bir şekilde sunan 
+güncel veriler 

@@ -1,0 +1,9 @@
+B48 Kapsam 3 sera gazı emisyonları için birincil veriler, işletmenin değer zincirindeki tedarikçilerden veya belirli 
+faaliyetlerle ilgili olarak değer zincirindeki diğer işletmeler den sağlanan verileri içerir.  Örneğin, birincil 
+veriler; sayaç okumalarından, elektrik faturalarından veya işletmenin değer zincirindeki belirli faaliyetleri 
+yansıtan diğer yöntemlerden elde edilebilir. Birincil veriler işletme içerisinden (örneğin, işletmenin kendi 
+kayıtlarından) veya tedarikçiler ile diğer de ğer zinciri ortakları gibi işletme dışından (örneğin, satın alınan 
+mal veya hizmetler için tedarikçiye-özgü emisyon faktörlerinden) toplanabilir. İşletmenin değer zincirindeki 
+belirli faaliyetlerden elde edilen veriler, işletmenin belirli değer zinciri faaliyetlerinin daha doğru bir temsilini 
+sağlar ve bu nedenle işletmenin Kapsam 3 sera gazı emisyonlarını n ölçümünde daha iyi bir dayanak 
+sağlayacaktır.  

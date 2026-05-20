@@ -1,0 +1,6 @@
+D5 Sürdürülebilirlikle ilgili finansal bilgi, asli kullanıcıların gelecekteki sonuçları tahmin etmek için yararlandığı 
+süreçlerde girdi olarak kullanılabiliyorsa, tahmin değerine sahiptir. Sürdürülebilirlikle ilgili finansal bilginin 
+tahmin değerine sahip olması için bir tahmin veya öngörü olması gerekmez. Tahmin değerine sahip olan 
+sürdürülebilirlikle ilgili finansal bilgi, asli kullanıcılar tarafından tahminde bulunulurken kullanılır. Örneğin, 
+(kirletilen suya ilişkin de bilgi içeren) su kalitesi hakkındaki bilgi, işletmenin faaliyet gösterdiği yerdeki su 
+kalitesi yükümlülüklerini karşılama kabiliyetine ilişkin kullanıcıların beklentilerine yönelik bilgi verebilir. 

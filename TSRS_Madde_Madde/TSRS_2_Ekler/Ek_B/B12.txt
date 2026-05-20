@@ -1,0 +1,10 @@
+B12 İklimle ilgili senaryo analizinde kullanılacak senaryoları, değişkenleri ve diğer girdileri seçerken işletme, 
+örneğin, yetkili kaynaklardan alınan ve kamuya açık ve ücretsiz olarak temin edilebilen iklimle ilgili bir veya 
+daha fazla senaryoyu -uluslararası ve bölgesel senaryolar dâhil- kullanabilir. İşletmenin, belirli bir senaryoyu 
+veya bir dizi senaryoyu kullan abilmek için makul ve desteklenebilir bir dayanağı olmalıdır. Örneğin, 
+emisyonların düzenlendiği -veya gelecekte düzenlenmesin in muhtemel olduğu - bir ülkede operasyonları 
+yoğunlaşan bir işletme, analizini daha düşük karbonlu bir ekonomiye düzenli bir geçişle veya iklim 
+değişikliğiyle ilgili en güncel uluslararası anlaşmaya ilişkin yasal taahhütlerle tutarlı bir senaryo kullanarak 
+gerçekleştirmenin uygun olduğuna karar verebilir. Örneğin başka bir ülkede, iklimle ilgili fiziksel risklere 
+maruz kalma derecesi yüksek olan bir işletme, analizini, iklimle ilgili mevcut politikaları dikkate alan yerel 
+bir senaryo kullanarak gerçekleştirmenin uygun olduğuna karar verebilir. 

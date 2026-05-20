@@ -1,0 +1,31 @@
+B63 Sigortacılık sektörüyle bağlantılı finansal faaliyetlerde bulunan bir işletme aşağıdakileri açıklar: 
+(a) Varlık sınıfına göre her sektör için Kapsam 1, Kapsam 2 ve Kapsam 3 sera gazı emisyonlarına göre 
+ayrıştırılmış mutlak brüt finanse edilen emisyonlar. İşletme; 
+(i) Sektöre göre ayrıştırma yaparken—sınıflandırma sisteminin raporlama tarihinde mevcut 
+olan en son sürümünü yansıtacak şekilde; karşı tarafları sınıflandırmak için, Küresel 
+Endüstri Sınıflandırma Standardı (GICS) 6-haneli endüstri-seviyesi kodu kullanır.  
+(ii) Varlık sınıfına göre ayrıştırma yaparken —yapılan açıklama; kredileri, tahvilleri, 
+sermaye yatırımlarını ve çekilmemiş kredi taahhütlerini içerir. Diğer varlık sınıfları için 
+finanse edilen emisyonları hesaplaması ve açıklaması durumunda işletme, ilave varlık 
+sınıflarının dâhil edilmesinin genel amaç lı finansal raporların kullanıcılarına neden 
+ihtiyaca uygun bilgi sağladığına dair bir izahı da dâhil eder. 
+(b) Varlık sınıfına göre her sektöre ilişkin brüt risk tutarı, işletmenin finansal tablolarının sunulduğu 
+para birimi cinsinden ifade edilir. Bu kapsamda; 
+(i) Finanse edilen tutarlar için—brüt risk, Türkiye Finansal Raporlama Standartlarına veya 
+diğer genel kabul görmüş muhasebe ilkelerine göre hazırlanıp hazırlanmadığına 
+bakılmaksızın, finanse edilen defter değerleri olarak (uygulanabilir olması durumunda, 
+zarar karşılığı düşülmeden) hesaplanır. 
+(ii) Çekilmemiş kredi taahhütleri için —işletme, taahhüdün tamamını kredi taahhütlerinin 
+çekilmiş kısmından ayrı olarak açıklar. 
+(c) İşletmenin finanse edilen emisyon hesaplamasına dâhil edilen brüt risk tutarının yüzdesi. İşletme; 
+(i) İşletmenin finanse edilen emisyon hesaplamasına dâhil edilen brüt risk tutarının 
+yüzdesinin %100’den az olması durumunda, hariç tutulan varlıkların türü de dâhil olmak 
+üzere, hariç tutulanları izah eden bilgileri açıklar. 
+(ii) Fonlanan tutarlar için, uygulanabilir olduğu durumlarda, riski azaltan faktörlerin tüm 
+etkilerini brüt risk tutarına dâhil etmez. 
+(iii) Finanse edilen emisyon hesaplamasına dâhil edilen çekilmemiş kredi taahhütlerinin 
+yüzdesini ayrı olarak açıklar. 
+(d) İşletmenin brüt risk tutarının büyüklüğüyle ilişkili olarak emisyon payını ilişkilendirmek için 
+kullandığı tahsis yöntemi de dâhil olmak üzere, işletmenin finanse ettiği emisyonlarını hesaplamak 
+için kullandığı metodoloji. 
+Sektörler-arası metrik kategorileri (29(b)-(g) paragrafı) 

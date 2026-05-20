@@ -1,0 +1,10 @@
+B45 Kapsam 3 sera gazı emisyonlarının tahmini; varsayımlara ve uygun girdilere dayalı verilerin yaklaşık olarak 
+hesaplanmasını içerir. Tahmin kullanarak Kapsam 3 sera gazı emisyonlarını ölçen bir işletmenin iki tür girdi 
+kullanıyor olması muhtemeldir: 
+(a) İşletmenin sera gazı emisyonlarına neden olan faaliyetini temsil eden veriler (faaliyet verileri).  
+Örneğin işletme, malların değer zinciri içerisinde taşınmasını temsi l etme k üzere,  kat edilen 
+mesafeyi faaliyet verisi olarak kullanabilir. 
+(b) Faaliyet verilerini sera gazı emisyonlarına dönüştüren emisyon faktörleri . Örneğin işletme, 
+emisyon faktörlerini kullanarak, kat edilen mesafeyi (faaliyet verileri ni) sera gazı emisyonu 
+verilerine dönüştürecektir. 
+İşletmenin değer zincirindeki belirli faaliyetlerden elde edilen veriler 

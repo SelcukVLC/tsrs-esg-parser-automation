@@ -1,0 +1,4 @@
+TERİM: CO2 eşdeğeri
+
+TANIM:
+Her bir sera gazının küresel ısınma potansiyelini, bir birim karbondioksitin küresel ısınma potansiyeli cinsinden ifade eden evrensel ölçü birimidir. Bu birim, farklı sera gazlarının salınımını (veya salınımından kaçınmayı) ortak bir temele göre değerlendirmek için kullanılır.

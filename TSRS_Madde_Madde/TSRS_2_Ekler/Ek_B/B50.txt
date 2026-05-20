@@ -1,0 +1,6 @@
+B50 İşletme ikincil verileri kullanıyorsa, verilerin temsil etmesi am açlanan değer zinciri faaliyetinde kullanılan 
+teknolojiye dayanan veya bu teknolojiyi temsil eden faaliyet veya emisyon verilerinin kullanımına öncelik 
+verir. Örneğin, bir işletme kendi faaliyetlerinden (örneğin, çalışanların seyahat ederken kullandığı belirli uçak 
+modeli, seyahat edilen mesafe ve seyahat sınıfı) birincil verileri elde edebilir ve daha sonra, birincil verileri 
+hava yolculuğundan kaynaklanan sera gazı emisyonların a ilişkin bir tahmine dönüştürmek amacıyla, söz 
+konusu faaliyetlerden kaynaklanan sera gazı emisyonlarını yansıtan ikincil verileri kullanabilir. 

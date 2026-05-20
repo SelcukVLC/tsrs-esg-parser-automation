@@ -1,0 +1,4 @@
+TERİM: Karbon kredisi
+
+TANIM:
+Karbon kredilendirme programı tarafından ihraç edilen ve sera gazı emisyonlarının azaltımını veya uzaklaştıtmasını temsil eden emisyon birimidir. Elektronik bir kayıt sistemi aracılığıyla karbon kredilerine benzersiz bir seri numarası verilir ve karbon kredileri, bu sistem aracılığıyla ihraç edilir, izlenir ve iptal edilir.

@@ -1,0 +1,6 @@
+B22 Bazı durumlarda, TSRS’ler, belirsiz sonuçları olan gelecekteki muhtemel olaylara ilişkin bilgilerin 
+açıklanmasını zorunlu kılar. Gelecekteki bu tür muhtemel olaylara ilişkin bir bilginin önemli olup olmadığına 
+karar verirken, işletme aşağıdakileri dikkate alır: 
+(a) Olayların; işletmenin kısa, orta ve uzun vadeli gelecekteki nakit akışlarının miktarı, zamanlaması 
+ve belirsizliği üzerindeki potansiyel etkileri (“olası sonuç” olarak anılır) ve 
+(b) Olası sonuç aralığı ve bu aralıktaki olası sonuçların gerçekleşme olasılığı. 

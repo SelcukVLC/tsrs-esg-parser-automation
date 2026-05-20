@@ -1,0 +1,6 @@
+TERİM: İklimle ilgili fiziksel riskler
+
+TANIM:
+Olay tabanlı gerçekleşen bir iklim değişikliğinden (akut fiziksel risk) veya iklim olaylarındaki uzun vadeli değişimlerden (kronik fiziksel risk) kaynaklanan risklerdir. Akut fiziksel riskler; şiddeti ve sıklığı artan fırtınalar, seller, kuraklık veya sıcak hava dalgaları gibi hava muhalefetiyle ilgili olaylardan kaynaklanır. Kronik fiziksel riskler ise, deniz seviyesinin yükselmesine, suya erişimin azalmasına, biyolojik çeşitlilik kaybına ve toprak verimliliğindeki değişikliklere yol açabilecek yağış ve sıcaklıktaki değişiklikler dâhil olmak üzere iklim olaylarındaki uzun vadeli değişimlerden kaynaklanır.
+
+Bu riskler, varlıklara doğrudan hasar verilmesinden veya tedarik zincirindeki aksamanın dolaylı etkilerinden kaynaklanan maliyetler gibi, işletme için finansal sonuçlar doğurabilir. İşletmenin finansal performansı da suya erişebilirlik, su temini ve su kalitesindeki değişikliklerden ve işletmenin tesislerini, operasyonlarını, tedarik zincirlerini, ulaşım ihtiyaçlarını ve çalışan sağlığı ile güvenliğini etkileyen aşırı sıcaklık değişikliklerinden etkilenebilir.

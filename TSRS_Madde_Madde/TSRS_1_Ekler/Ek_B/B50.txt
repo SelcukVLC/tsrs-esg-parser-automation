@@ -1,0 +1,6 @@
+B50 Bazı durumlarda, bir metrik için açıklanan tutar, bir tahmindir. B51 paragrafında belirtilenler dışında, önceki 
+dönemde açıklanan tahmini tutarla ilgili yeni bir bilginin elde edilmesi ve yeni bilginin, söz konusu dönemde 
+var olan şartlara ilişkin kanıt sağlaması durumunda, işletme: 
+(a) Yeni bilgiyi yansıtan ve revize edilmiş karşılaştırmalı tutarı açıklar, 
+(b) Önceki dönemde açıklanan tutar ile revize edilmiş karşılaştırmalı tutar arasındaki farkı açıklar ve  
+(c) Karşılaştırmalı tutarın revize edilmesinin nedenlerini açıklar. 

@@ -1,0 +1,5 @@
+B9 İşletme, hem dâhili hem de harici, çeşitli veri kaynaklarını kullanabilir. Muhtemel veri kaynakları; işletmenin 
+risk yönetimi süreçlerini , sektör ve rakiplerin deneyim lerini ve dış derecelendirmeler ile raporlar ve 
+istatistikleri içerir . İşletme tarafından finansal tabloların hazırlanmasında, iş modelinin yürütülmesinde, 
+stratejisinin belirlenmesinde ve risk ve fırsatların yönetilmesinde kullanılan bilgilerin, aşırı maliyet veya 
+çabaya katlanmaksızın işletme tarafından elde edilebildiği kabul edilir. 

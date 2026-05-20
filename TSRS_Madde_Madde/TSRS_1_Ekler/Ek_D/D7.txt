@@ -1,0 +1,7 @@
+D7 Sürdürülebilirlikle ilgili finansal bilginin tahm in değeri ve doğrulama değeri birbiriyle ilişkilidir. Tahmin 
+değerine sahip olan bilgi, genellikle doğrulama değerine de sahiptir. Örneğin, cari yıl sera gazı emisyonuna 
+ilişkin bilgi gelecek yıllara ilişkin sera gazı emisyonlarının tahmin edilmesinde daya nak olarak 
+kullanılabileceği gibi, geçmiş yıllarda cari yıl sera gazı emisyonu için yapılmış olan tahminlerle de 
+karşılaştırılabilir. Bu karşılaştırmaların sonuçları, daha önceki tahminlerin yapılması sırasında uygulanan 
+süreçlerin düzeltilmesi ve iyileştirilmesinde kullanıcılara yardımcı olabilir. 
+Önemlilik 
